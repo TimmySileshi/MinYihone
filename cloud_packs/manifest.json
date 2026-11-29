@@ -1,0 +1,41 @@
+{
+  "manifestVersion": 1,
+  "packs": [
+    {
+      "id": "pack_enkutatash_meskel",
+      "amharicTitle": "እንቁጣጣሽና መስቀል",
+      "englishTitle": "Enkutatash & Meskel Seasonal",
+      "description": "የአዲስ ዓመትና የመስቀል በዓል ልዩ ቃላት",
+      "version": 1,
+      "clueCount": 25,
+      "iconKey": "celebration",
+      "accentHex": "0xFFF4B41A",
+      "tag": "CULTURE",
+      "url": "packs/enkutatash_meskel.json"
+    },
+    {
+      "id": "pack_arada_slang",
+      "amharicTitle": "የአራዳ ቋንቋና ቀልዶች",
+      "englishTitle": "Addis Slang & Street Vibes",
+      "description": "የአዲስ አበባ ዘመናዊ አነጋገሮችና ቃላት",
+      "version": 1,
+      "clueCount": 25,
+      "iconKey": "mood",
+      "accentHex": "0xFFE85D2A",
+      "tag": "FUN",
+      "url": "packs/arada_slang.json"
+    },
+    {
+      "id": "pack_kids_easy",
+      "amharicTitle": "ለልጆች ቀላል ቃላት",
+      "englishTitle": "Kids Easy Party Pack",
+      "description": "ለህፃናትና ለቤተሰብ በጣም ቀላል ቃላት",
+      "version": 1,
+      "clueCount": 25,
+      "iconKey": "star",
+      "accentHex": "0xFF1FB36B",
+      "tag": "FUN",
+      "url": "packs/kids_easy.json"
+    }
+  ]
+}
