@@ -1,5 +1,5 @@
 {
-  "manifestVersion": 1,
+  "manifestVersion": 2,
   "packs": [
     {
       "id": "pack_enkutatash_meskel",
@@ -14,6 +14,18 @@
       "url": "packs/enkutatash_meskel.json"
     },
     {
+      "id": "pack_genna_timket",
+      "amharicTitle": "ገናና ጥምቀት",
+      "englishTitle": "Genna & Timket Holidays",
+      "description": "የገናና የጥምቀት በዓላት ባህላዊ ቃላት",
+      "version": 1,
+      "clueCount": 25,
+      "iconKey": "celebration",
+      "accentHex": "0xFF2D7FF9",
+      "tag": "CULTURE",
+      "url": "packs/genna_timket.json"
+    },
+    {
       "id": "pack_arada_slang",
       "amharicTitle": "የአራዳ ቋንቋና ቀልዶች",
       "englishTitle": "Addis Slang & Street Vibes",
@@ -24,6 +36,30 @@
       "accentHex": "0xFFE85D2A",
       "tag": "FUN",
       "url": "packs/arada_slang.json"
+    },
+    {
+      "id": "pack_ethiopian_music_hits",
+      "amharicTitle": "የኢትዮጵያ ዘፈኖችና ዜማዎች",
+      "englishTitle": "Ethiopian Classic & Modern Hits",
+      "description": "ታዋቂ የኢትዮጵያ ዘፈኖችና ባንዶች (አንጎራጉሩ ወይም ግለጹ!)",
+      "version": 1,
+      "clueCount": 25,
+      "iconKey": "music",
+      "accentHex": "0xFFEC4899",
+      "tag": "FUN",
+      "url": "packs/ethiopian_music_hits.json"
+    },
+    {
+      "id": "pack_world_football",
+      "amharicTitle": "የዓለም እግር ኳስ",
+      "englishTitle": "World Football & Legends",
+      "description": "ታዋቂ ተጫዋቾች፣ ክለቦችና የእግር ኳስ ቃላት",
+      "version": 1,
+      "clueCount": 25,
+      "iconKey": "sports",
+      "accentHex": "0xFF1FB36B",
+      "tag": "FUN",
+      "url": "packs/world_football.json"
     },
     {
       "id": "pack_kids_easy",
